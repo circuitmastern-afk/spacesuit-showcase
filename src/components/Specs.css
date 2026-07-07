@@ -1,0 +1,35 @@
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.spec-card {
+  padding: 28px 24px;
+  background: var(--color-panel);
+  border: 1px solid rgba(30, 111, 255, 0.18);
+  border-left: 3px solid var(--color-blue);
+  border-radius: 8px;
+}
+
+.spec-label {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-text-dim);
+}
+
+.spec-value {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-cyan);
+  text-shadow: 0 0 14px rgba(0, 229, 255, 0.35);
+  margin: 10px 0 6px;
+}
+
+.spec-detail {
+  color: var(--color-text-dim);
+  font-size: 0.95rem;
+}

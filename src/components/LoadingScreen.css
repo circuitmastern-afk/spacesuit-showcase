@@ -1,0 +1,48 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.loading-logo {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: var(--glow-cyan);
+  letter-spacing: 0.3em;
+}
+
+.loading-label {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.35em;
+  color: var(--color-text-dim);
+}
+
+.loading-bar-track {
+  width: min(420px, 70vw);
+  height: 4px;
+  background: rgba(0, 229, 255, 0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.loading-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-blue), var(--color-cyan));
+  box-shadow: var(--glow-cyan);
+  border-radius: 2px;
+}
+
+.loading-percent {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--color-cyan);
+}

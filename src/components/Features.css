@@ -1,0 +1,57 @@
+.features {
+  background: var(--color-bg-alt);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  text-align: left;
+  padding: 26px;
+  background: var(--color-panel);
+  border: 1px solid rgba(0, 229, 255, 0.12);
+  border-radius: 10px;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  border-color: rgba(0, 229, 255, 0.4);
+}
+
+.feature-card.active {
+  border-color: var(--color-cyan);
+  box-shadow: var(--glow-cyan);
+}
+
+.feature-index {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  color: var(--color-blue);
+  letter-spacing: 0.2em;
+}
+
+.feature-card h3 {
+  margin: 10px 0 12px;
+  font-size: 1.05rem;
+  color: #fff;
+}
+
+.feature-card p {
+  color: var(--color-text-dim);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+
+.feature-link {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--color-cyan);
+}

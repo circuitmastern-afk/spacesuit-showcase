@@ -1,0 +1,89 @@
+/* Global styles — dark futuristic aerospace theme */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-bg: #030510;
+  --color-bg-alt: #060a18;
+  --color-panel: rgba(8, 14, 30, 0.75);
+  --color-blue: #1e6fff;
+  --color-cyan: #00e5ff;
+  --color-text: #dce8f5;
+  --color-text-dim: #7d8fa8;
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+  --glow-cyan: 0 0 10px rgba(0, 229, 255, 0.6), 0 0 30px rgba(0, 229, 255, 0.25);
+  --glow-blue: 0 0 10px rgba(30, 111, 255, 0.6), 0 0 30px rgba(30, 111, 255, 0.25);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+}
+
+section {
+  position: relative;
+  padding: 100px 6vw;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.section-title span {
+  color: var(--color-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.section-sub {
+  color: var(--color-text-dim);
+  font-size: 1.1rem;
+  max-width: 640px;
+  margin-bottom: 48px;
+}
+
+/* Neon buttons shared across sections */
+.neon-btn {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-cyan);
+  background: rgba(0, 229, 255, 0.06);
+  border: 1px solid rgba(0, 229, 255, 0.45);
+  border-radius: 4px;
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.neon-btn:hover,
+.neon-btn.active {
+  background: rgba(0, 229, 255, 0.16);
+  box-shadow: var(--glow-cyan);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-bg); }
+::-webkit-scrollbar-thumb { background: rgba(0, 229, 255, 0.3); border-radius: 4px; }
